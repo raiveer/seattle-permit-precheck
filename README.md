@@ -15,7 +15,7 @@ Team project for MSIS Data Analytics. Data: City of Seattle open data, [Plan Rev
 | `sample_permits.json` | 10 real permits filed after the training window. The site shows them as samples, and you can also upload the file to test it. |
 | `notebook/seattle_permit_corrections.ipynb` | The full analysis, executed with outputs: data pull, exploratory analysis, three classifiers, review-time regression, temporal validation and the model export. |
 | `notebook/retrain_model.py` | The notebook as a plain script. Running it downloads both datasets from the API and writes a fresh `permit_model.json`. |
-| `slides/Predicting_Repeat_Permit_Corrections.pdf` | The presentation deck, 17 slides. |
+| `slides/Predicting_Repeat_Permit_Corrections.pdf` / `.pptx` | The presentation deck, 17 slides, as a PDF and as an editable PowerPoint with speaker notes. |
 | `slides/speaker_notes.md` | Speaker notes for each slide. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
 
