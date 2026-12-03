@@ -2,7 +2,7 @@
 
 Checks a Seattle building permit application before it is submitted. It flags field errors and scores how likely the permit is to need **repeat corrections** (3 or more plan-review cycles). It also lists the city review teams the project will likely face.
 
-**Live site:** `https://<your-github-username>.github.io/seattle-permit-precheck/`
+**Live site:** `https://raiveer.github.io/seattle-permit-precheck/`
 
 Team project for MSIS Data Analytics. Data: City of Seattle open data, [Plan Review (tqk8-y2z5)](https://data.seattle.gov/d/tqk8-y2z5) and [Building Permits (76t5-zqzr)](https://data.seattle.gov/d/76t5-zqzr).
 
@@ -39,13 +39,13 @@ Team project for MSIS Data Analytics. Data: City of Seattle open data, [Plan Rev
    git init -b main
    git add .
    git commit -m "Seattle Permit Precheck"
-   git remote add origin https://github.com/<your-github-username>/seattle-permit-precheck.git
+   git remote add origin https://github.com/raiveer/seattle-permit-precheck.git
    git push -u origin main
    ```
 
    You can also skip the command line. On the empty repo's page, choose **uploading an existing file** and drag in everything in this folder. Include `.nojekyll`; on a Mac, press Cmd+Shift+. in Finder to show hidden files.
 3. In the repo, go to **Settings → Pages**. Under **Build and deployment**, set **Source** to *Deploy from a branch*, **Branch** to `main`, and the folder to `/ (root)`. Then click **Save**.
-4. Wait a minute or two, then open `https://<your-github-username>.github.io/seattle-permit-precheck/`. The **Actions** tab shows the deploy status.
+4. Wait a minute or two, then open `https://raiveer.github.io/seattle-permit-precheck/`. The **Actions** tab shows the deploy status.
 
 Updating the site later only takes a push to `main`; Pages redeploys automatically.
 
