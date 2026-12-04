@@ -17,6 +17,7 @@ Team project for MSIS Data Analytics. Data: City of Seattle open data, [Plan Rev
 | `notebook/retrain_model.py` | The notebook as a plain script. Running it downloads both datasets from the API and writes a fresh `permit_model.json`. |
 | `slides/Predicting_Repeat_Permit_Corrections.pdf` / `.pptx` | The presentation deck, 17 slides, as a PDF and as an editable PowerPoint with speaker notes. |
 | `slides/speaker_notes.md` | Speaker notes for each slide. |
+| `tests/live_data_test.js` | End-to-end test against live city data: looks up real permits through the page, then scores every permit filed since Dec 2025 with the page's own code. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
 
 ## Results at a glance
